@@ -1,0 +1,10 @@
+{
+  "latest_crime_year": 2023,
+  "total_crimes_against_women_2023": 448211,
+  "rape_cases_2023": 29670,
+  "chargesheeting_rate_2023": 77.6,
+  "investigation_pendency_rate_2023": 28.7,
+  "conviction_rate": null,
+  "conviction_rate_note": "Conviction rate is not available in the uploaded datasets. Police chargesheeting rate is shown separately and must not be treated as conviction.",
+  "telangana_note": "Telangana is available from 2014 onward in uploaded datasets."
+}

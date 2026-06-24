@@ -1,0 +1,55 @@
+crime_head,year,source_file,cases_reported,cases_chargesheeted,total_cases_disposed_by_police,cases_pending_investigation,chargesheeting_rate,investigation_pendency_rate
+Murder with Rape/Gang Rape,2023,NCRB_CII_2023_Table_3A.5_0.csv,230,230,268,142,85.8,34.6
+Dowry Deaths,2023,NCRB_CII_2023_Table_3A.5_0.csv,6156,5888,6515,2886,90.4,30.7
+Abetment to Suicide of Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,4825,4279,4725,3594,90.6,43.2
+Miscarriage,2023,NCRB_CII_2023_Table_3A.5_0.csv,309,183,297,148,61.6,33.2
+Acid Attack,2023,NCRB_CII_2023_Table_3A.5_0.csv,113,86,105,62,81.9,37.1
+Attempt to Acid Attack,2023,NCRB_CII_2023_Table_3A.5_0.csv,41,27,38,39,71.1,50.0
+Cruelty by Husband or his relatives,2023,NCRB_CII_2023_Table_3A.5_0.csv,133676,119252,136352,45970,87.5,25.1
+Kidnapping and Abduction of Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,88605,33099,87813,50421,37.7,36.5
+Kidnapping and Abduction,2023,NCRB_CII_2023_Table_3A.5_0.csv,47867,12322,45789,26444,26.9,36.6
+Kidnapping and Abduction in order to Murder,2023,NCRB_CII_2023_Table_3A.5_0.csv,53,35,68,75,51.5,52.4
+Kidnapping for Ransom,2023,NCRB_CII_2023_Table_3A.5_0.csv,115,54,92,107,58.7,53.8
+Kidnapping and Abduction of Women to compel her for marriage,2023,NCRB_CII_2023_Table_3A.5_0.csv,30496,15844,31756,17169,49.9,35.1
+Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,15859,8233,17658,7045,46.6,28.5
+Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,14637,7611,14098,10124,54.0,41.7
+Procuration of Minor Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,1858,1262,2373,1130,53.2,32.3
+Importation of Girls from Foreign Country,2023,NCRB_CII_2023_Table_3A.5_0.csv,2,3,3,3,100.0,50.0
+Kidnapping and Abduction of Women - Others,2023,NCRB_CII_2023_Table_3A.5_0.csv,8214,3579,7732,5493,46.3,41.5
+Human Trafficking,2023,NCRB_CII_2023_Table_3A.5_0.csv,1211,1029,1106,741,93.0,40.1
+Selling of Minor Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,11,23,24,24,95.8,50.0
+Buying of Minor Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,4,3,3,15,100.0,83.3
+Rape,2023,NCRB_CII_2023_Table_3A.5_0.csv,29670,24582,30608,9726,80.3,24.1
+Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,28821,23682,29631,9270,79.9,23.8
+Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,849,900,977,456,92.1,31.8
+Attempt to Commit Rape,2023,NCRB_CII_2023_Table_3A.5_0.csv,2796,2162,3023,1196,71.5,28.3
+Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,2702,2051,2889,1062,71.0,26.9
+Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,94,111,134,134,82.8,49.6
+Assault on Women with Intent to Outrage her Modesty,2023,NCRB_CII_2023_Table_3A.5_0.csv,83891,72846,85426,28033,85.3,24.7
+Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,82544,71258,83559,27687,85.3,24.9
+Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,1347,1588,1867,346,85.1,15.6
+Insult to the Modesty of Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,8823,7561,8480,5514,89.2,39.4
+Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,8804,7536,8450,5493,89.2,39.4
+Girls,2023,NCRB_CII_2023_Table_3A.5_0.csv,19,25,30,21,83.3,41.2
+Total IPC Crimes against Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,360361,271250,364783,148511,74.4,28.9
+Dowry Prohibition Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,15489,13893,16343,7362,85.0,31.0
+Immoral Traffic (Prevention) Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,1788,1262,1311,2086,96.3,61.2
+"Procuring, inducing Children for the sake of prostitution",2023,NCRB_CII_2023_Table_3A.5_0.csv,403,383,390,833,98.2,67.6
+Detaining a person in premises where prostitution is carried on,2023,NCRB_CII_2023_Table_3A.5_0.csv,253,162,170,301,95.3,63.9
+Prostitution in or in the vicinity of public places,2023,NCRB_CII_2023_Table_3A.5_0.csv,213,169,174,132,97.1,43.1
+Seducing or soliciting for purpose of prostitution,2023,NCRB_CII_2023_Table_3A.5_0.csv,124,61,63,90,96.8,58.8
+Other Sections under ITP Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,795,487,514,730,94.7,58.7
+Protection of Women from Domestic Violence Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,632,592,656,299,90.2,31.3
+Cyber Crimes/Information Technology Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,3678,1827,3210,4036,56.9,55.7
+Publishing or Transmitting of Sexually Explicit Material,2023,NCRB_CII_2023_Table_3A.5_0.csv,2767,1498,2508,2634,59.7,51.2
+Other Women Centric Cyber Crimes,2023,NCRB_CII_2023_Table_3A.5_0.csv,911,329,702,1402,46.9,66.6
+Protection of Children from Sexual Offences Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,66232,62086,65811,19890,94.3,23.2
+POCSO Act Section 4 & 6,2023,NCRB_CII_2023_Table_3A.5_0.csv,40046,38019,39785,10751,95.6,21.3
+POCSO Act Section 8 & 10,2023,NCRB_CII_2023_Table_3A.5_0.csv,22149,20435,22005,7176,92.9,24.6
+POCSO Act Section 12,2023,NCRB_CII_2023_Table_3A.5_0.csv,2778,2496,2723,1294,91.7,32.2
+POCSO Act Section 14 & 15,2023,NCRB_CII_2023_Table_3A.5_0.csv,698,655,721,477,90.8,39.8
+"POCSO Act Section 17,18,19",2023,NCRB_CII_2023_Table_3A.5_0.csv,513,437,530,169,82.5,24.2
+POCSO Act r/w Section 377 IPC,2023,NCRB_CII_2023_Table_3A.5_0.csv,48,44,47,23,93.6,32.9
+Indecent Representation of Women (Prohibition) Act,2023,NCRB_CII_2023_Table_3A.5_0.csv,31,27,32,35,84.4,52.2
+Total SLL Crimes against Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,87850,79687,87363,33708,91.2,27.8
+Total Crime against Women,2023,NCRB_CII_2023_Table_3A.5_0.csv,448211,350937,452146,182219,77.6,28.7
