@@ -1,3 +1,9 @@
+---
+title: Women Safety Dashboard
+sdk: docker
+app_port: 7860
+---
+
 # Women Safety Statistical Analysis and Justice Gap Dashboard
 
 Evidence-based dashboard module for the CausalGuard project. It turns public crime and justice datasets into an explainable frontend dashboard plus a FastAPI backend for demo, analysis, and hackathon storytelling.
@@ -156,9 +162,48 @@ git commit -m "Prepare app for deployment"
 git push -u origin main
 ```
 
+## No-Card Deployment Option
+
+If Render is asking for payment info, use Hugging Face Spaces instead. Their official docs currently say Spaces can run on `CPU Basic` for free, with `2 vCPU`, `16 GB` RAM, and `50 GB` disk by default.
+
+This repo is now prepared for a single-container Docker deployment there:
+
+- `Dockerfile`
+- `.dockerignore`
+- `backend/main.py` now serves the built React app and the API together
+
+### Deploy On Hugging Face Spaces
+
+1. Go to Hugging Face Spaces.
+2. Click `Create new Space`.
+3. Choose a name.
+4. Select `Docker` as the SDK.
+5. Keep the default free CPU hardware.
+6. Create the Space.
+7. Upload this repo's files to the Space repository, or push the repo with git.
+
+If you push with git, the basic flow is:
+
+```bash
+git remote add hf https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME
+git push hf main
+```
+
+After the push, Hugging Face will build the Docker image and publish the app on:
+
+```text
+https://YOUR_USERNAME-YOUR_SPACE_NAME.hf.space
+```
+
+### How this deployment works
+
+- The frontend is built inside Docker.
+- FastAPI serves both the API and the frontend from one app.
+- In production, the frontend uses the same site origin, so no separate API host is needed.
+
 ## Deploy On Render
 
-This repo includes a [render.yaml](D:/Hackathons/HackArena/trae_projects/Women_Safety_Analysis/render.yaml:1) blueprint that deploys:
+This repo includes a `render.yaml` blueprint that deploys:
 
 - `women-safety-api` as a Python web service
 - `women-safety-frontend` as a static site

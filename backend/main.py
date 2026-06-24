@@ -1,5 +1,8 @@
-from fastapi import FastAPI
+from pathlib import Path
+
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from schemas import RiskPredictionRequest, RiskPredictionResponse
 from data_loader import (
     get_summary_stats,
@@ -12,26 +15,62 @@ from data_loader import (
 )
 from risk_model import calculate_risk_score
 from explanation_engine import generate_explanation
-from config import APP_HOST, APP_PORT, PROJECT_ROOT, DATASETS_DIR, PROCESSED_DATA_DIR, FRONTEND_ORIGINS
+from config import (
+    APP_HOST,
+    APP_PORT,
+    PROJECT_ROOT,
+    DATASETS_DIR,
+    PROCESSED_DATA_DIR,
+    FRONTEND_DIST_DIR,
+    FRONTEND_ORIGINS,
+)
 
 app = FastAPI(title="Women Safety Intelligence Dashboard API")
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=FRONTEND_ORIGINS,
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+if FRONTEND_ORIGINS:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=FRONTEND_ORIGINS,
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+
+
+def _frontend_index_file() -> Path:
+    return FRONTEND_DIST_DIR / "index.html"
+
+
+def _serve_frontend_app(path: str = ""):
+    index_file = _frontend_index_file()
+    if not index_file.exists():
+        raise HTTPException(status_code=404, detail="Frontend build not found")
+
+    requested_path = (FRONTEND_DIST_DIR / path).resolve()
+    frontend_root = FRONTEND_DIST_DIR.resolve()
+
+    if path and requested_path.is_file() and requested_path.is_relative_to(frontend_root):
+        return FileResponse(requested_path)
+
+    return FileResponse(index_file)
 
 
 @app.get("/")
 async def root():
+    index_file = _frontend_index_file()
+    if index_file.exists():
+        return FileResponse(index_file)
+
     return {
         "message": "Women Safety Intelligence Dashboard API",
         "version": "1.0.0",
         "status": "running"
     }
+
+
+@app.get("/api/health")
+async def health_check():
+    return {"status": "ok"}
 
 
 @app.get("/api/summary")
@@ -86,6 +125,14 @@ async def predict_risk(request: RiskPredictionRequest):
         main_factors=main_factors,
         recommendation=recommendation
     )
+
+
+@app.get("/{full_path:path}", include_in_schema=False)
+async def serve_frontend(full_path: str):
+    if full_path.startswith("api/"):
+        raise HTTPException(status_code=404, detail="API route not found")
+
+    return _serve_frontend_app(full_path)
 
 
 if __name__ == "__main__":

@@ -33,6 +33,7 @@ RAW_DATA_DIR = DATASETS_DIR
 PROCESSED_DATA_DIR = DATASETS_DIR / "processed"
 MODELS_DIR = PROJECT_ROOT / "models"
 REPORTS_DIR = PROJECT_ROOT / "reports"
+FRONTEND_DIST_DIR = PROJECT_ROOT / "frontend" / "dist"
 
 _load_local_env()
 
